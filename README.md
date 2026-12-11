@@ -21,7 +21,7 @@
 ### Activity
 
 <!-- STATS:START -->
-过去一年 <b>1187</b> commits · <b>1394</b> stars · <b>31</b> 个公开仓库
+过去一年 <b>1187</b> commits · <b>1413</b> stars · <b>31</b> 个公开仓库
 <!-- STATS:END -->
 
 <div align="center">
